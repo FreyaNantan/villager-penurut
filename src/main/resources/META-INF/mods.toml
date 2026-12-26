@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[66,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="villager_penurut"
+version="1.0.0"
+displayName="Villager Penurut"
+description="Perintahkan villager lewat chat."
+
+[[dependencies.villager_penurut]]
+    modId="forge"
+    mandatory=true
+    versionRange="[66,)"
+    ordering="NONE"
+    side="BOTH"
